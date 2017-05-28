@@ -50,6 +50,8 @@ AUTH_URL="https://www.amazon.com/ap/oa?client_id=${CLIENT_ID}&scope=$(echo $SCOP
 open ${AUTH_URL}
 ```
 
+Sometimes the `open` command doesn't work replace it with available web browser, for instance I have Firefox and replaced it with a `firefox ${AUTH_URL}`
+
 Make the script executable:
 
 ```sh
