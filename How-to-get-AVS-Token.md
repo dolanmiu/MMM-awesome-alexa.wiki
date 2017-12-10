@@ -57,7 +57,7 @@ Sometimes the `open` command doesn't work replace it with available web browser,
 Make the script executable:
 
 ```sh
-$ chmod aug+x auth_code.sh
+$ chmod u+x auth_code.sh
 ```
 
 Run the script:
