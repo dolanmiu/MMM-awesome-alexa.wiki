@@ -11,3 +11,5 @@ Because its a MagicMirror plugin, you would need to clone the repo into the `mod
 Try and commit the TS files, and the dist in seperate commits
 
 To test your changes, start the MagicMirror. Since, its already a `/module`, it will simply work.
+
+**Important**: You need `devDependencies`, so make sure you `npm install`
