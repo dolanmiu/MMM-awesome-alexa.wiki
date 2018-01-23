@@ -1,0 +1,4 @@
+client_id=amzn1.application-oa2-client.eadccab07cf14c8db5aec65ebc6f70c1
+client_secret=594506f6f734b356ba957311dd555247eeceb47a0ce087e6d1de30172018c02a
+code grant_type=code
+redirect_uri=https%3A%2F%2Fsakirtemel.github.io%2FMMM-alexa%2F
