@@ -1,3 +1,13 @@
+# DEPRECATED
+
+Here is the new way to get an AVS token:
+
+```
+$ npm run avs-token-helper
+$ npm run avs-refreshToken-helper
+```
+---------------
+
 **Reference:** https://miguelmota.com/blog/alexa-voice-service-authentication/
 
 > Here I am going to walk you through on how to retrieve an access token in order to be able to interact with the Alexa Voice Service by using cURL.
