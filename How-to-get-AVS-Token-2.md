@@ -1,3 +1,14 @@
+# NOTE: DEPRECATED
+
+Here is the new way to get an AVS token:
+
+```
+$ npm run avs-token-helper
+$ npm run avs-refreshToken-helper
+```
+
+--------------
+
 > This is another way of getting a refresh token as pointed out by @NilSkilz
 > Link to original discussion: https://github.com/dolanmiu/MMM-awesome-alexa/issues/14
 
